@@ -1,0 +1,39 @@
+{
+  "cookies": [
+    {
+      "name": "XSRF-TOKEN",
+      "value": "eyJpdiI6IkUzYlRVNFFXcEVxcmlXZndXbnlFdkE9PSIsInZhbHVlIjoiY0EzSHVONGFkR0NXVms3Wk5NU2JiTU53UE55a1JFRjlSTTNhNGVqMklIdXZhWWl0UTNsUlpCZS9QR1ZJWXJCTERPemdQSkJEMWRMM05UYlA5MERHWDRvTHd3Rlh2RjhibkNEbWIyR2praHJsakNjOE9sNFFlWlBRZC9RSForSXkiLCJtYWMiOiIxMDE5NzdiMGM2ODRkN2QxZGIwYTFjNmQzNzg0ZTFlOWMxNGViMDAzOGEzNDlhN2EyOTc4MDNlMWE3NTRiNjljIiwidGFnIjoiIn0%3D",
+      "domain": ".dali.utv.st",
+      "path": "/",
+      "expires": 1774901442.975572,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "whmcs_client_area_session",
+      "value": "eyJpdiI6IjA2Q29Wa3hIdGhoY2RvRzdNV2NVK2c9PSIsInZhbHVlIjoicVV1am11alVCNldyU05uajFnUGxqb0FqR1BBRko1ZWVuazNMQ2NJSEdCTHUrU2hnbVkrSlNxTStvdXR1T0lNbzJIOXFleGN5eWhacW50MmR6Ty9NOXhvQld6TWZhSm14NlZTS21qNTRNaVlXNXFJa3M4aU8rbVZHNHNoZ3NOUkEiLCJtYWMiOiI0NzAyMmU0YzgyOWU4YzVhZTIxMzM4MTcyZDYwZGMzMzUyNjc2MmQ2ZjQyYzJmZWE5YTM4NjRjMmYzOWVjZmQxIiwidGFnIjoiIn0%3D",
+      "domain": ".dali.utv.st",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://dali.utv.st",
+      "localStorage": [
+        {
+          "name": "Bearer",
+          "value": "53|WzzRkOfGqdJlhskKUu3pG34OJG6WpUNWJ83aRQtL17043a92"
+        },
+        {
+          "name": "newBackupCode",
+          "value": "undefined"
+        }
+      ]
+    }
+  ]
+}

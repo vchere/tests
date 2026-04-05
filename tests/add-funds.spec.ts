@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const TEST_EMAIL = 'CloudVad+auto1@bahnhof-ua.st';
+const TEST_EMAIL = 'CloudVad@bahnhof-ua.st';
 const TEST_PASSWORD = '7880114qQ!';
 const DEPOSIT_AMOUNT = '10';
 
